@@ -1,0 +1,43 @@
+Food,Region,Meal,Type,Calories,Safe for Diabetic,Glucose Min,Glucose Max
+Idli (2 pieces),South,Breakfast,Vegetarian,140,Yes,85,130
+Dosa (1 medium),South,Breakfast,Vegetarian,170,Yes,85,135
+Upma (Semolina),South,Breakfast,Vegetarian,180,Yes,85,130
+Poha,North,Breakfast,Vegetarian,160,Yes,85,130
+Vegetable Paratha (no ghee),North,Breakfast,Vegetarian,200,Yes,90,135
+Ragi Dosa,South,Breakfast,Vegetarian,160,Yes,85,130
+Besan Chilla,North,Breakfast,Vegetarian,150,Yes,85,130
+Oats Upma,Both,Breakfast,Vegetarian,170,Yes,85,130
+Moong Dal Chilla,Both,Breakfast,Vegetarian,160,Yes,85,130
+Vegetable Sandwich (Whole Wheat),Both,Breakfast,Vegetarian,180,Yes,85,130
+Keerai Masiyal,South,Lunch,Vegetarian,80,Yes,80,120
+Cabbage Poriyal,South,Lunch,Vegetarian,100,Yes,85,130
+Kootu (Dal + Veg),South,Lunch,Vegetarian,130,Yes,85,135
+Rajma,North,Lunch,Vegetarian,140,Yes,90,140
+Lauki Sabzi,North,Lunch,Vegetarian,90,Yes,85,130
+Bhindi Fry (Low Oil),North,Lunch,Vegetarian,100,Yes,90,135
+Multigrain Roti + Dal,Both,Lunch,Vegetarian,180,Yes,85,140
+Vegetable Kurma,South,Lunch,Vegetarian,180,Yes,90,140
+Brown Rice + Sambar,South,Lunch,Vegetarian,190,Yes,90,140
+Palak Paneer (Low Fat),North,Lunch,Vegetarian,170,Yes,90,135
+Quinoa Khichdi,Both,Lunch,Vegetarian,170,Yes,85,135
+Sprout Salad,Both,Lunch,Vegetarian,100,Yes,80,130
+Tandoori Chicken (No Butter),North,Lunch,Non-Vegetarian,250,Yes,90,160
+Fish Curry (Seer Fish),South,Lunch,Non-Vegetarian,200,Yes,85,140
+Tofu Bhurji,Both,Lunch,Vegetarian,160,Yes,85,135
+Chicken Curry (Grilled),South,Lunch,Non-Vegetarian,220,Yes,90,150
+Ragi Mudde + Sambar,South,Lunch,Vegetarian,200,Yes,90,135
+Vegetable Biryani (Brown Rice),Both,Lunch,Vegetarian,210,Yes,90,140
+Lemon Rice (Low Oil),South,Lunch,Vegetarian,160,Yes,90,135
+Chapati + Sabzi,North,Dinner,Vegetarian,160,Yes,90,140
+Thayir Sadam (Curd Rice - Low Fat),South,Dinner,Vegetarian,150,Yes,85,130
+Broken Wheat Upma,Both,Dinner,Vegetarian,180,Yes,85,130
+Vegetable Khichdi,Both,Dinner,Vegetarian,190,Yes,90,135
+Stuffed Paratha (Cauliflower - no ghee),North,Dinner,Vegetarian,200,Yes,90,135
+Bottle Gourd Curry (Lauki),North,Dinner,Vegetarian,100,Yes,85,130
+Spinach Dal,South,Dinner,Vegetarian,130,Yes,90,130
+Grilled Paneer Skewers,Both,Dinner,Vegetarian,180,Yes,90,135
+Oats Dosa,Both,Dinner,Vegetarian,170,Yes,85,130
+Vegetable Semiya Upma,South,Dinner,Vegetarian,180,Yes,90,135
+Zucchini Sabzi,Both,Dinner,Vegetarian,100,Yes,85,130
+Pumpkin Curry,South,Dinner,Vegetarian,110,Yes,85,130
+Cucumber Raita,Both,Dinner,Vegetarian,70,Yes,80,130

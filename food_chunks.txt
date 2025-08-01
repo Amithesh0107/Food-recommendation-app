@@ -1,0 +1,378 @@
+Food: Idli (2 pieces)
+Region: South
+Meal: Breakfast
+Type: Vegetarian
+Calories: 140
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Dosa (1 medium)
+Region: South
+Meal: Breakfast
+Type: Vegetarian
+Calories: 170
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 135
+
+Food: Upma (Semolina)
+Region: South
+Meal: Breakfast
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Poha
+Region: North
+Meal: Breakfast
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Vegetable Paratha (no ghee)
+Region: North
+Meal: Breakfast
+Type: Vegetarian
+Calories: 200
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Ragi Dosa
+Region: South
+Meal: Breakfast
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Besan Chilla
+Region: North
+Meal: Breakfast
+Type: Vegetarian
+Calories: 150
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Oats Upma
+Region: Both
+Meal: Breakfast
+Type: Vegetarian
+Calories: 170
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Moong Dal Chilla
+Region: Both
+Meal: Breakfast
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Vegetable Sandwich (Whole Wheat)
+Region: Both
+Meal: Breakfast
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Keerai Masiyal
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 80
+Safe for Diabetic: Yes
+Glucose Min: 80
+Glucose Max: 120
+
+Food: Cabbage Poriyal
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 100
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Kootu (Dal + Veg)
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 130
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 135
+
+Food: Rajma
+Region: North
+Meal: Lunch
+Type: Vegetarian
+Calories: 140
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 140
+
+Food: Lauki Sabzi
+Region: North
+Meal: Lunch
+Type: Vegetarian
+Calories: 90
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Bhindi Fry (Low Oil)
+Region: North
+Meal: Lunch
+Type: Vegetarian
+Calories: 100
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Multigrain Roti + Dal
+Region: Both
+Meal: Lunch
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 140
+
+Food: Vegetable Kurma
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 140
+
+Food: Brown Rice + Sambar
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 190
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 140
+
+Food: Palak Paneer (Low Fat)
+Region: North
+Meal: Lunch
+Type: Vegetarian
+Calories: 170
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Quinoa Khichdi
+Region: Both
+Meal: Lunch
+Type: Vegetarian
+Calories: 170
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 135
+
+Food: Sprout Salad
+Region: Both
+Meal: Lunch
+Type: Vegetarian
+Calories: 100
+Safe for Diabetic: Yes
+Glucose Min: 80
+Glucose Max: 130
+
+Food: Tandoori Chicken (No Butter)
+Region: North
+Meal: Lunch
+Type: Non-Vegetarian
+Calories: 250
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 160
+
+Food: Fish Curry (Seer Fish)
+Region: South
+Meal: Lunch
+Type: Non-Vegetarian
+Calories: 200
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 140
+
+Food: Tofu Bhurji
+Region: Both
+Meal: Lunch
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 135
+
+Food: Chicken Curry (Grilled)
+Region: South
+Meal: Lunch
+Type: Non-Vegetarian
+Calories: 220
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 150
+
+Food: Ragi Mudde + Sambar
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 200
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Vegetable Biryani (Brown Rice)
+Region: Both
+Meal: Lunch
+Type: Vegetarian
+Calories: 210
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 140
+
+Food: Lemon Rice (Low Oil)
+Region: South
+Meal: Lunch
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Chapati + Sabzi
+Region: North
+Meal: Dinner
+Type: Vegetarian
+Calories: 160
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 140
+
+Food: Thayir Sadam (Curd Rice - Low Fat)
+Region: South
+Meal: Dinner
+Type: Vegetarian
+Calories: 150
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Broken Wheat Upma
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Vegetable Khichdi
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 190
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Stuffed Paratha (Cauliflower - no ghee)
+Region: North
+Meal: Dinner
+Type: Vegetarian
+Calories: 200
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Bottle Gourd Curry (Lauki)
+Region: North
+Meal: Dinner
+Type: Vegetarian
+Calories: 100
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Spinach Dal
+Region: South
+Meal: Dinner
+Type: Vegetarian
+Calories: 130
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 130
+
+Food: Grilled Paneer Skewers
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Oats Dosa
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 170
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Vegetable Semiya Upma
+Region: South
+Meal: Dinner
+Type: Vegetarian
+Calories: 180
+Safe for Diabetic: Yes
+Glucose Min: 90
+Glucose Max: 135
+
+Food: Zucchini Sabzi
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 100
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Pumpkin Curry
+Region: South
+Meal: Dinner
+Type: Vegetarian
+Calories: 110
+Safe for Diabetic: Yes
+Glucose Min: 85
+Glucose Max: 130
+
+Food: Cucumber Raita
+Region: Both
+Meal: Dinner
+Type: Vegetarian
+Calories: 70
+Safe for Diabetic: Yes
+Glucose Min: 80
+Glucose Max: 130
+
